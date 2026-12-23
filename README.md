@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0EA5E9&height=200&section=header&text=Payal%20Sharma&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Analyst%20%7C%20Python%20%7C%20SQL%20%7C%20Excel&descSize=17&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:6D28D9,50:2563EB,100:06B6D4&height=250&section=header&text=Payal%20Sharma&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20Analytics%20%7C%20Python%20%7C%20SQL%20%7C%20Excel&descAlignY=60&descSize=20"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Turning+Data+into+Insights;Learning+Data+Analytics+Every+Day;Exploring+Python%2C+SQL+%26+Dashboards"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel;Turning+Data+into+Insights;Building+Real-World+Projects"/>
 
 </div>
 
@@ -11,74 +11,108 @@
 
 ## 👩🏻‍💻 About Me
 
-- 🎓 Aspiring Data Analyst
-- 🐍 Learning Python and Advanced Python
+```python
+class DataAnalyst:
+    def __init__(self):
+        self.name = "Payal Sharma"
+        self.role = "Aspiring Data Analyst"
+        self.skills = ["Python", "SQL", "Excel"]
+        self.libraries = ["Pandas", "NumPy"]
+        self.learning = "Advanced Python & Dashboards"
+        self.goal = "Transform Data into Insights"
+
+    def introduction(self):
+        print("Welcome to my Data Analytics Portfolio!")
+
+me = DataAnalyst()
+me.introduction()
+```
+
+- 🎓 Passionate about Data Analytics
+- 📊 Interested in Business Intelligence
+- 🐍 Learning Advanced Python
 - 🗄️ Working with SQL and MySQL
-- 📊 Exploring Excel and Data Visualization
-- 📈 Building Data Analytics Projects
-- 🚀 Turning raw data into meaningful insights
+- 📈 Building interactive dashboards
+- 🚀 Working on real-world datasets
 
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark&perline=5"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white"/>
 
 </div>
 
 ---
 
-## 📊 Areas of Interest
+## 📌 Core Competencies
 
-- Data Cleaning & Preparation
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Business Intelligence
-- Dashboard Development
-- Sales & Retail Analytics
+| Category | Skills |
+|---|---|
+| 🐍 Python | Functions, OOP, File Handling |
+| 🗄️ SQL | Joins, Subqueries, Views, Constraints |
+| 📊 Excel | Pivot Tables, Formulas, Data Validation |
+| 🧹 Data Cleaning | Missing Values, Duplicates |
+| 📈 Data Analysis | EDA, Trends, Business Insights |
+| 🎨 Visualization | Charts and Dashboards |
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Tools | Status |
-|---|---|---|
-| Retail Sales Analytics | Python, SQL, Excel | 🔄 In Progress |
-| Employee Data Analysis | Python, SQL | 📚 Learning |
-| Sales Dashboard | Excel | 📚 Learning |
+### 🛒 Retail Sales Analytics
+**Status:** In Progress
+
+- Data cleaning and preparation
+- Sales and profit analysis
+- SQL-based business queries
+- Excel dashboard
+- Python data visualization
+
+**Tools:** Python | SQL | Excel | Pandas
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Payal-sharma-01&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Payal-sharma-01&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Payal-sharma-01&show_icons=true&theme=radical&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Payal-sharma-01&layout=compact&theme=radical&hide_border=true"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Payal-sharma-01&theme=radical&hide_border=true"/>
 
 </div>
 
 ---
 
-## 💡 My Goal
+## 🎯 Currently Working On
 
-*To transform raw data into meaningful insights and build impactful data analytics projects.*
+- [ ] Advanced Python
+- [ ] SQL Case Studies
+- [ ] Retail Sales Analytics Project
+- [ ] Interactive Excel Dashboard
+- [ ] End-to-End Data Analysis Portfolio
 
 ---
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile!
+### 💡 Data tells a story. I turn it into insights.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0F172A&height=100&section=footer"/>
+<img src="https://komarev.com/ghpvc/?username=Payal-sharma-01&label=Profile%20Views&color=8b5cf6&style=for-the-badge"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:6D28D9&height=120&section=footer"/>
 
 </div>
