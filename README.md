@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:6D28D9,50:2563EB,100:06B6D4&height=250&section=header&text=Payal%20Sharma&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20Analytics%20%7C%20Python%20%7C%20SQL%20%7C%20Excel&descAlignY=60&descSize=20"/>
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel;Turning+Data+into+Insights"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel;Turning+Data+into+Insights;Thanks+for+watching"/>
 
 
 </div>
